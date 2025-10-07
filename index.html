@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>PHP Web Push Example</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px;
+      background: #f5f7fa;
+      color: #333;
+    }
+    h1 { margin-bottom: 8px; }
+    button {
+      background: #0069ff;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 8px;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background .2s;
+      margin-bottom: 24px;
+    }
+    button:hover { background: #0051c7; }
+    button:disabled {
+      background: #9babbe;
+      cursor: not-allowed;
+      opacity: 0.6;
+    }
+    button.unsubscribe {
+      background: #ff4d4f;
+    }
+    button.unsubscribe:hover { background: #d9383b; }
+    .status {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .status span { font-weight: 600; }
+    textarea {
+      width: 100%;
+      max-width: 600px;
+      height: 160px;
+      padding: 12px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      resize: vertical;
+      font-family: monospace;
+    }
+  </style>
+</head>
+<body>
+  <h1>Web Push Notifications with PHP</h1>
+  <p>Click the button to subscribe to push notifications.</p>
+  <div class="status">
+    Service-Worker: <span id="swStatus">—</span> | Subscribed: <span id="subStatus">—</span>
+  </div>
+  <button id="subscribeButton">Subscribe</button>
+  <textarea id="notificationData" placeholder="Notification data will appear here..." readonly></textarea>
+
+  <script src="app.js"></script>
+</body>
+</html>
