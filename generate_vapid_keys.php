@@ -1,5 +1,14 @@
 #!/usr/bin/env php
 <?php
+/**
+ * WebPush implementation in pure PHP.
+ *
+ * Simple script to create `vapid_public.key` and `vapid_private.key` VAPID key
+ * files.
+ *
+ * Author: Ernani Azevedo <azevedo@voipdomain.io>
+ */
+
 function generateVAPIDKeys ()
 {
   $config = array (
