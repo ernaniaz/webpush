@@ -18,9 +18,9 @@ This repo demonstrates **end-to-end Web Push** with minimal dependencies:
 2. **Back-end PHP** stores that JSON and later builds a standards-compliant push request using  `webpush_send.php` which implements VAPID, ECDH, HKDF and AES-GCM in ~400 lines of functions.
 3. The push request is sent over HTTP/2 to the vendor’s push service (FCM for Chromium, Mozilla Push Service for Firefox, etc.). The browser then delivers a `push` event to the Service-Worker which displays (or routes) a notification.
 
-For an illustrated explanation of each layer see the linked technical docs above.
+For an illustrated explanation of each layer see the linked technical docs below.
 
-This repository shows a **minimal, pure-PHP** way to experiment with the Web Push API – both from the browser’s Service-Worker side and from the server that delivers the push messages.
+This repository shows a **minimal, pure-PHP** way to experiment with the Web Push API – both from the browser’s Service-Worker side and from the server that delivers the push messages. If you're looking for a PHP class implementation, I recommend [web-push-libs/web-push-php](https://github.com/web-push-libs/web-push-php) implementation.
 
 > Technical deep-dives:
 >
